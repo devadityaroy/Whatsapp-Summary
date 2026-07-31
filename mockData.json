@@ -1,0 +1,117 @@
+{
+  "compatibility": {
+    "score": 92,
+    "title": "Cosmic Counterparts",
+    "description": "Your conversation flows like a well-rehearsed sitcom. You balance each other's chaos with just the right amount of grounding reality."
+  },
+  "relationshipReplay": [
+    {
+      "title": "The Late Night Debates",
+      "description": "Most of your deep conversations happen between 1 AM and 3 AM when the world is asleep."
+    },
+    {
+      "title": "Meme Economy",
+      "description": "You communicate primarily through inside jokes and references that would confuse anyone else."
+    }
+  ],
+  "personalities": [
+    {
+      "name": "User 1",
+      "description": "The instigator of chaos, always bringing the most random thoughts at exactly the wrong time."
+    },
+    {
+      "name": "User 2",
+      "description": "The voice of reason who eventually gives up and joins the madness anyway."
+    }
+  ],
+  "timeCapsule": [
+    {
+      "sender": "User 1",
+      "text": "Are we still pretending to be responsible adults today?",
+      "context": "The message that defined your entire dynamic."
+    },
+    {
+      "sender": "User 2",
+      "text": "I'm not saying you're wrong, I'm just saying I refuse to agree with you.",
+      "context": "Peak stubbornness achieved."
+    }
+  ],
+  "alternateUniverseAwards": [
+    {
+      "awardName": "Fastest Typer in the West",
+      "winner": "User 1",
+      "description": "Can send 15 messages in the time it takes the other person to type 'ok'."
+    },
+    {
+      "awardName": "CEO of Leaving on Read",
+      "winner": "User 2",
+      "description": "Needs 3-5 business days to process any emotional information."
+    }
+  ],
+  "roast": "You two text like you're constantly trying to win an argument that neither of you remembers starting.",
+  "emojiTranslator": [
+    {
+      "emojis": "💀😭",
+      "meaning": "That is mildly amusing but I am exhaling slightly harder than usual."
+    },
+    {
+      "emojis": "👍",
+      "meaning": "I am deeply offended and this conversation is now over."
+    },
+    {
+      "emojis": "👀",
+      "meaning": "I saw something chaotic and I am waiting for you to notice too."
+    }
+  ],
+  "secretDynamic": "One of you is the tired parent, the other is the feral child, and you switch roles daily.",
+  "attachmentStyle": {
+    "style": "Securely Chaotic",
+    "description": "You know they're not going anywhere, which gives you full permission to be absolutely unhinged."
+  },
+  "toxicityScore": 15,
+  "chaosIndex": "Controlled Demolition",
+  "eras": [
+    {
+      "name": "The Awkward Beginning",
+      "description": "When you still used proper punctuation and full sentences."
+    },
+    {
+      "name": "The Meme Wars",
+      "description": "A dark period where no actual words were exchanged, only images."
+    },
+    {
+      "name": "Total Synchronization",
+      "description": "Current era: finishing each other's sentences and sharing one brain cell."
+    }
+  ],
+  "redFlags": [
+    "Texting 'we need to talk' and then disappearing for an hour.",
+    "Responding to a heartfelt paragraph with a single emoji."
+  ],
+  "greenFlags": [
+    "Remembering incredibly specific, tiny details from conversations months ago.",
+    "Hyping each other up for literally no reason."
+  ],
+  "sentimentPulse": {
+    "mood": "Playfully Sarcastic",
+    "description": "Beneath the constant roasting lies a foundation of genuine mutual support and affection.",
+    "primaryEmoji": "🤡"
+  },
+  "smartReplies": [
+    {
+      "style": "The Deflector",
+      "text": "Anyway, how's that working out for you?",
+      "context": "When they drop lore you weren't prepared for."
+    },
+    {
+      "style": "The Enabler",
+      "text": "Honestly? You should absolutely do it. Buy it right now.",
+      "context": "When they're debating a terrible financial decision."
+    },
+    {
+      "style": "The Reality Check",
+      "text": "Bestie, respectfully, no.",
+      "context": "When they're about to text their ex."
+    }
+  ]
+}
